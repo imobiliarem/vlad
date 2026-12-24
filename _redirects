@@ -1,0 +1,4 @@
+/administrare https://www.imobiliarem.ro/administrare-imobile/ 301
+/administrare/* https://www.imobiliarem.ro/administrare-imobile/ 301
+/he-draft https://he.imobiliarem.ro/ 302
+/he-draft/* https://he.imobiliarem.ro/ 302
